@@ -1,0 +1,10 @@
+{
+  "brain": {
+    "lesion": [
+      {
+        "image": "/gpool/home/wangshaoxiong/dataset/brats/brain/test/lesion/01103.jpg",
+        "mask": "/gpool/home/wangshaoxiong/dataset/brats/brain/ground_truth/lesion/01103_mask.png"
+      }
+    ]
+  }
+}

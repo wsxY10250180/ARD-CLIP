@@ -1,0 +1,47 @@
+{
+    "carpet": [
+        "/gpool/home/wangshaoxiong/dataset/mvtec/carpet/train/good/148.png"
+    ],
+    "bottle": [
+        "/gpool/home/wangshaoxiong/dataset/mvtec/bottle/train/good/093.png"
+    ],
+    "hazelnut": [
+        "/gpool/home/wangshaoxiong/dataset/mvtec/hazelnut/train/good/056.png"
+    ],
+    "leather": [
+        "/gpool/home/wangshaoxiong/dataset/mvtec/leather/train/good/148.png"
+    ],
+    "cable": [
+        "/gpool/home/wangshaoxiong/dataset/mvtec/cable/train/good/009.png"
+    ],
+    "capsule": [
+        "/gpool/home/wangshaoxiong/dataset/mvtec/capsule/train/good/063.png"
+    ],
+    "grid": [
+        "/gpool/home/wangshaoxiong/dataset/mvtec/grid/train/good/190.png"
+    ],
+    "pill": [
+        "/gpool/home/wangshaoxiong/dataset/mvtec/pill/train/good/184.png"
+    ],
+    "transistor": [
+        "/gpool/home/wangshaoxiong/dataset/mvtec/transistor/train/good/078.png"
+    ],
+    "metal_nut": [
+        "/gpool/home/wangshaoxiong/dataset/mvtec/metal_nut/train/good/104.png"
+    ],
+    "screw": [
+        "/gpool/home/wangshaoxiong/dataset/mvtec/screw/train/good/093.png"
+    ],
+    "toothbrush": [
+        "/gpool/home/wangshaoxiong/dataset/mvtec/toothbrush/train/good/051.png"
+    ],
+    "zipper": [
+        "/gpool/home/wangshaoxiong/dataset/mvtec/zipper/train/good/189.png"
+    ],
+    "tile": [
+        "/gpool/home/wangshaoxiong/dataset/mvtec/tile/train/good/066.png"
+    ],
+    "wood": [
+        "/gpool/home/wangshaoxiong/dataset/mvtec/wood/train/good/014.png"
+    ]
+}

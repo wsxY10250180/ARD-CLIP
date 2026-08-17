@@ -1,0 +1,470 @@
+{
+  "bottle": {
+    "broken_large": [
+      {
+        "image": "/gpool/home/wangshaoxiong/dataset/mvtec/bottle/test/broken_large/006.png",
+        "mask": "/gpool/home/wangshaoxiong/dataset/mvtec/bottle/ground_truth/broken_large/006_mask.png"
+      }
+    ],
+    "broken_small": [
+      {
+        "image": "/gpool/home/wangshaoxiong/dataset/mvtec/bottle/test/broken_small/018.png",
+        "mask": "/gpool/home/wangshaoxiong/dataset/mvtec/bottle/ground_truth/broken_small/018_mask.png"
+      }
+    ],
+    "contamination": [
+      {
+        "image": "/gpool/home/wangshaoxiong/dataset/mvtec/bottle/test/contamination/009.png",
+        "mask": "/gpool/home/wangshaoxiong/dataset/mvtec/bottle/ground_truth/contamination/009_mask.png"
+      }
+    ]
+  },
+  "cable": {
+    "bent_wire": [
+      {
+        "image": "/gpool/home/wangshaoxiong/dataset/mvtec/cable/test/bent_wire/008.png",
+        "mask": "/gpool/home/wangshaoxiong/dataset/mvtec/cable/ground_truth/bent_wire/008_mask.png"
+      }
+    ],
+    "cable_swap": [
+      {
+        "image": "/gpool/home/wangshaoxiong/dataset/mvtec/cable/test/cable_swap/009.png",
+        "mask": "/gpool/home/wangshaoxiong/dataset/mvtec/cable/ground_truth/cable_swap/009_mask.png"
+      }
+    ],
+    "combined": [
+      {
+        "image": "/gpool/home/wangshaoxiong/dataset/mvtec/cable/test/combined/001.png",
+        "mask": "/gpool/home/wangshaoxiong/dataset/mvtec/cable/ground_truth/combined/001_mask.png"
+      }
+    ],
+    "cut_inner_insulation": [
+      {
+        "image": "/gpool/home/wangshaoxiong/dataset/mvtec/cable/test/cut_inner_insulation/010.png",
+        "mask": "/gpool/home/wangshaoxiong/dataset/mvtec/cable/ground_truth/cut_inner_insulation/010_mask.png"
+      }
+    ],
+    "cut_outer_insulation": [
+      {
+        "image": "/gpool/home/wangshaoxiong/dataset/mvtec/cable/test/cut_outer_insulation/003.png",
+        "mask": "/gpool/home/wangshaoxiong/dataset/mvtec/cable/ground_truth/cut_outer_insulation/003_mask.png"
+      }
+    ],
+    "missing_cable": [
+      {
+        "image": "/gpool/home/wangshaoxiong/dataset/mvtec/cable/test/missing_cable/001.png",
+        "mask": "/gpool/home/wangshaoxiong/dataset/mvtec/cable/ground_truth/missing_cable/001_mask.png"
+      }
+    ],
+    "missing_wire": [
+      {
+        "image": "/gpool/home/wangshaoxiong/dataset/mvtec/cable/test/missing_wire/002.png",
+        "mask": "/gpool/home/wangshaoxiong/dataset/mvtec/cable/ground_truth/missing_wire/002_mask.png"
+      }
+    ],
+    "poke_insulation": [
+      {
+        "image": "/gpool/home/wangshaoxiong/dataset/mvtec/cable/test/poke_insulation/001.png",
+        "mask": "/gpool/home/wangshaoxiong/dataset/mvtec/cable/ground_truth/poke_insulation/001_mask.png"
+      }
+    ]
+  },
+  "capsule": {
+    "crack": [
+      {
+        "image": "/gpool/home/wangshaoxiong/dataset/mvtec/capsule/test/crack/006.png",
+        "mask": "/gpool/home/wangshaoxiong/dataset/mvtec/capsule/ground_truth/crack/006_mask.png"
+      }
+    ],
+    "faulty_imprint": [
+      {
+        "image": "/gpool/home/wangshaoxiong/dataset/mvtec/capsule/test/faulty_imprint/002.png",
+        "mask": "/gpool/home/wangshaoxiong/dataset/mvtec/capsule/ground_truth/faulty_imprint/002_mask.png"
+      }
+    ],
+    "poke": [
+      {
+        "image": "/gpool/home/wangshaoxiong/dataset/mvtec/capsule/test/poke/001.png",
+        "mask": "/gpool/home/wangshaoxiong/dataset/mvtec/capsule/ground_truth/poke/001_mask.png"
+      }
+    ],
+    "scratch": [
+      {
+        "image": "/gpool/home/wangshaoxiong/dataset/mvtec/capsule/test/scratch/007.png",
+        "mask": "/gpool/home/wangshaoxiong/dataset/mvtec/capsule/ground_truth/scratch/007_mask.png"
+      }
+    ],
+    "squeeze": [
+      {
+        "image": "/gpool/home/wangshaoxiong/dataset/mvtec/capsule/test/squeeze/015.png",
+        "mask": "/gpool/home/wangshaoxiong/dataset/mvtec/capsule/ground_truth/squeeze/015_mask.png"
+      }
+    ]
+  },
+  "carpet": {
+    "color": [
+      {
+        "image": "/gpool/home/wangshaoxiong/dataset/mvtec/carpet/test/color/009.png",
+        "mask": "/gpool/home/wangshaoxiong/dataset/mvtec/carpet/ground_truth/color/009_mask.png"
+      }
+    ],
+    "cut": [
+      {
+        "image": "/gpool/home/wangshaoxiong/dataset/mvtec/carpet/test/cut/013.png",
+        "mask": "/gpool/home/wangshaoxiong/dataset/mvtec/carpet/ground_truth/cut/013_mask.png"
+      }
+    ],
+    "hole": [
+      {
+        "image": "/gpool/home/wangshaoxiong/dataset/mvtec/carpet/test/hole/007.png",
+        "mask": "/gpool/home/wangshaoxiong/dataset/mvtec/carpet/ground_truth/hole/007_mask.png"
+      }
+    ],
+    "metal_contamination": [
+      {
+        "image": "/gpool/home/wangshaoxiong/dataset/mvtec/carpet/test/metal_contamination/011.png",
+        "mask": "/gpool/home/wangshaoxiong/dataset/mvtec/carpet/ground_truth/metal_contamination/011_mask.png"
+      }
+    ],
+    "thread": [
+      {
+        "image": "/gpool/home/wangshaoxiong/dataset/mvtec/carpet/test/thread/016.png",
+        "mask": "/gpool/home/wangshaoxiong/dataset/mvtec/carpet/ground_truth/thread/016_mask.png"
+      }
+    ]
+  },
+  "grid": {
+    "bent": [
+      {
+        "image": "/gpool/home/wangshaoxiong/dataset/mvtec/grid/test/bent/004.png",
+        "mask": "/gpool/home/wangshaoxiong/dataset/mvtec/grid/ground_truth/bent/004_mask.png"
+      }
+    ],
+    "broken": [
+      {
+        "image": "/gpool/home/wangshaoxiong/dataset/mvtec/grid/test/broken/001.png",
+        "mask": "/gpool/home/wangshaoxiong/dataset/mvtec/grid/ground_truth/broken/001_mask.png"
+      }
+    ],
+    "glue": [
+      {
+        "image": "/gpool/home/wangshaoxiong/dataset/mvtec/grid/test/glue/010.png",
+        "mask": "/gpool/home/wangshaoxiong/dataset/mvtec/grid/ground_truth/glue/010_mask.png"
+      }
+    ],
+    "metal_contamination": [
+      {
+        "image": "/gpool/home/wangshaoxiong/dataset/mvtec/grid/test/metal_contamination/002.png",
+        "mask": "/gpool/home/wangshaoxiong/dataset/mvtec/grid/ground_truth/metal_contamination/002_mask.png"
+      }
+    ],
+    "thread": [
+      {
+        "image": "/gpool/home/wangshaoxiong/dataset/mvtec/grid/test/thread/010.png",
+        "mask": "/gpool/home/wangshaoxiong/dataset/mvtec/grid/ground_truth/thread/010_mask.png"
+      }
+    ]
+  },
+  "hazelnut": {
+    "crack": [
+      {
+        "image": "/gpool/home/wangshaoxiong/dataset/mvtec/hazelnut/test/crack/001.png",
+        "mask": "/gpool/home/wangshaoxiong/dataset/mvtec/hazelnut/ground_truth/crack/001_mask.png"
+      }
+    ],
+    "cut": [
+      {
+        "image": "/gpool/home/wangshaoxiong/dataset/mvtec/hazelnut/test/cut/014.png",
+        "mask": "/gpool/home/wangshaoxiong/dataset/mvtec/hazelnut/ground_truth/cut/014_mask.png"
+      }
+    ],
+    "hole": [
+      {
+        "image": "/gpool/home/wangshaoxiong/dataset/mvtec/hazelnut/test/hole/008.png",
+        "mask": "/gpool/home/wangshaoxiong/dataset/mvtec/hazelnut/ground_truth/hole/008_mask.png"
+      }
+    ],
+    "print": [
+      {
+        "image": "/gpool/home/wangshaoxiong/dataset/mvtec/hazelnut/test/print/006.png",
+        "mask": "/gpool/home/wangshaoxiong/dataset/mvtec/hazelnut/ground_truth/print/006_mask.png"
+      }
+    ]
+  },
+  "leather": {
+    "color": [
+      {
+        "image": "/gpool/home/wangshaoxiong/dataset/mvtec/leather/test/color/005.png",
+        "mask": "/gpool/home/wangshaoxiong/dataset/mvtec/leather/ground_truth/color/005_mask.png"
+      }
+    ],
+    "cut": [
+      {
+        "image": "/gpool/home/wangshaoxiong/dataset/mvtec/leather/test/cut/017.png",
+        "mask": "/gpool/home/wangshaoxiong/dataset/mvtec/leather/ground_truth/cut/017_mask.png"
+      }
+    ],
+    "fold": [
+      {
+        "image": "/gpool/home/wangshaoxiong/dataset/mvtec/leather/test/fold/010.png",
+        "mask": "/gpool/home/wangshaoxiong/dataset/mvtec/leather/ground_truth/fold/010_mask.png"
+      }
+    ],
+    "glue": [
+      {
+        "image": "/gpool/home/wangshaoxiong/dataset/mvtec/leather/test/glue/000.png",
+        "mask": "/gpool/home/wangshaoxiong/dataset/mvtec/leather/ground_truth/glue/000_mask.png"
+      }
+    ],
+    "poke": [
+      {
+        "image": "/gpool/home/wangshaoxiong/dataset/mvtec/leather/test/poke/014.png",
+        "mask": "/gpool/home/wangshaoxiong/dataset/mvtec/leather/ground_truth/poke/014_mask.png"
+      }
+    ]
+  },
+  "metal_nut": {
+    "bent": [
+      {
+        "image": "/gpool/home/wangshaoxiong/dataset/mvtec/metal_nut/test/bent/012.png",
+        "mask": "/gpool/home/wangshaoxiong/dataset/mvtec/metal_nut/ground_truth/bent/012_mask.png"
+      }
+    ],
+    "color": [
+      {
+        "image": "/gpool/home/wangshaoxiong/dataset/mvtec/metal_nut/test/color/020.png",
+        "mask": "/gpool/home/wangshaoxiong/dataset/mvtec/metal_nut/ground_truth/color/020_mask.png"
+      }
+    ],
+    "flip": [
+      {
+        "image": "/gpool/home/wangshaoxiong/dataset/mvtec/metal_nut/test/flip/009.png",
+        "mask": "/gpool/home/wangshaoxiong/dataset/mvtec/metal_nut/ground_truth/flip/009_mask.png"
+      }
+    ],
+    "scratch": [
+      {
+        "image": "/gpool/home/wangshaoxiong/dataset/mvtec/metal_nut/test/scratch/021.png",
+        "mask": "/gpool/home/wangshaoxiong/dataset/mvtec/metal_nut/ground_truth/scratch/021_mask.png"
+      }
+    ]
+  },
+  "pill": {
+    "color": [
+      {
+        "image": "/gpool/home/wangshaoxiong/dataset/mvtec/pill/test/color/004.png",
+        "mask": "/gpool/home/wangshaoxiong/dataset/mvtec/pill/ground_truth/color/004_mask.png"
+      }
+    ],
+    "combined": [
+      {
+        "image": "/gpool/home/wangshaoxiong/dataset/mvtec/pill/test/combined/012.png",
+        "mask": "/gpool/home/wangshaoxiong/dataset/mvtec/pill/ground_truth/combined/012_mask.png"
+      }
+    ],
+    "contamination": [
+      {
+        "image": "/gpool/home/wangshaoxiong/dataset/mvtec/pill/test/contamination/015.png",
+        "mask": "/gpool/home/wangshaoxiong/dataset/mvtec/pill/ground_truth/contamination/015_mask.png"
+      }
+    ],
+    "crack": [
+      {
+        "image": "/gpool/home/wangshaoxiong/dataset/mvtec/pill/test/crack/021.png",
+        "mask": "/gpool/home/wangshaoxiong/dataset/mvtec/pill/ground_truth/crack/021_mask.png"
+      }
+    ],
+    "faulty_imprint": [
+      {
+        "image": "/gpool/home/wangshaoxiong/dataset/mvtec/pill/test/faulty_imprint/011.png",
+        "mask": "/gpool/home/wangshaoxiong/dataset/mvtec/pill/ground_truth/faulty_imprint/011_mask.png"
+      }
+    ],
+    "pill_type": [
+      {
+        "image": "/gpool/home/wangshaoxiong/dataset/mvtec/pill/test/pill_type/005.png",
+        "mask": "/gpool/home/wangshaoxiong/dataset/mvtec/pill/ground_truth/pill_type/005_mask.png"
+      }
+    ],
+    "scratch": [
+      {
+        "image": "/gpool/home/wangshaoxiong/dataset/mvtec/pill/test/scratch/001.png",
+        "mask": "/gpool/home/wangshaoxiong/dataset/mvtec/pill/ground_truth/scratch/001_mask.png"
+      }
+    ]
+  },
+  "screw": {
+    "manipulated_front": [
+      {
+        "image": "/gpool/home/wangshaoxiong/dataset/mvtec/screw/test/manipulated_front/009.png",
+        "mask": "/gpool/home/wangshaoxiong/dataset/mvtec/screw/ground_truth/manipulated_front/009_mask.png"
+      }
+    ],
+    "scratch_head": [
+      {
+        "image": "/gpool/home/wangshaoxiong/dataset/mvtec/screw/test/scratch_head/014.png",
+        "mask": "/gpool/home/wangshaoxiong/dataset/mvtec/screw/ground_truth/scratch_head/014_mask.png"
+      }
+    ],
+    "scratch_neck": [
+      {
+        "image": "/gpool/home/wangshaoxiong/dataset/mvtec/screw/test/scratch_neck/023.png",
+        "mask": "/gpool/home/wangshaoxiong/dataset/mvtec/screw/ground_truth/scratch_neck/023_mask.png"
+      }
+    ],
+    "thread_side": [
+      {
+        "image": "/gpool/home/wangshaoxiong/dataset/mvtec/screw/test/thread_side/013.png",
+        "mask": "/gpool/home/wangshaoxiong/dataset/mvtec/screw/ground_truth/thread_side/013_mask.png"
+      }
+    ],
+    "thread_top": [
+      {
+        "image": "/gpool/home/wangshaoxiong/dataset/mvtec/screw/test/thread_top/003.png",
+        "mask": "/gpool/home/wangshaoxiong/dataset/mvtec/screw/ground_truth/thread_top/003_mask.png"
+      }
+    ]
+  },
+  "tile": {
+    "crack": [
+      {
+        "image": "/gpool/home/wangshaoxiong/dataset/mvtec/tile/test/crack/013.png",
+        "mask": "/gpool/home/wangshaoxiong/dataset/mvtec/tile/ground_truth/crack/013_mask.png"
+      }
+    ],
+    "glue_strip": [
+      {
+        "image": "/gpool/home/wangshaoxiong/dataset/mvtec/tile/test/glue_strip/006.png",
+        "mask": "/gpool/home/wangshaoxiong/dataset/mvtec/tile/ground_truth/glue_strip/006_mask.png"
+      }
+    ],
+    "gray_stroke": [
+      {
+        "image": "/gpool/home/wangshaoxiong/dataset/mvtec/tile/test/gray_stroke/009.png",
+        "mask": "/gpool/home/wangshaoxiong/dataset/mvtec/tile/ground_truth/gray_stroke/009_mask.png"
+      }
+    ],
+    "oil": [
+      {
+        "image": "/gpool/home/wangshaoxiong/dataset/mvtec/tile/test/oil/009.png",
+        "mask": "/gpool/home/wangshaoxiong/dataset/mvtec/tile/ground_truth/oil/009_mask.png"
+      }
+    ],
+    "rough": [
+      {
+        "image": "/gpool/home/wangshaoxiong/dataset/mvtec/tile/test/rough/012.png",
+        "mask": "/gpool/home/wangshaoxiong/dataset/mvtec/tile/ground_truth/rough/012_mask.png"
+      }
+    ]
+  },
+  "toothbrush": {
+    "defective": [
+      {
+        "image": "/gpool/home/wangshaoxiong/dataset/mvtec/toothbrush/test/defective/020.png",
+        "mask": "/gpool/home/wangshaoxiong/dataset/mvtec/toothbrush/ground_truth/defective/020_mask.png"
+      }
+    ]
+  },
+  "transistor": {
+    "bent_lead": [
+      {
+        "image": "/gpool/home/wangshaoxiong/dataset/mvtec/transistor/test/bent_lead/007.png",
+        "mask": "/gpool/home/wangshaoxiong/dataset/mvtec/transistor/ground_truth/bent_lead/007_mask.png"
+      }
+    ],
+    "cut_lead": [
+      {
+        "image": "/gpool/home/wangshaoxiong/dataset/mvtec/transistor/test/cut_lead/001.png",
+        "mask": "/gpool/home/wangshaoxiong/dataset/mvtec/transistor/ground_truth/cut_lead/001_mask.png"
+      }
+    ],
+    "damaged_case": [
+      {
+        "image": "/gpool/home/wangshaoxiong/dataset/mvtec/transistor/test/damaged_case/005.png",
+        "mask": "/gpool/home/wangshaoxiong/dataset/mvtec/transistor/ground_truth/damaged_case/005_mask.png"
+      }
+    ],
+    "misplaced": [
+      {
+        "image": "/gpool/home/wangshaoxiong/dataset/mvtec/transistor/test/misplaced/005.png",
+        "mask": "/gpool/home/wangshaoxiong/dataset/mvtec/transistor/ground_truth/misplaced/005_mask.png"
+      }
+    ]
+  },
+  "wood": {
+    "color": [
+      {
+        "image": "/gpool/home/wangshaoxiong/dataset/mvtec/wood/test/color/002.png",
+        "mask": "/gpool/home/wangshaoxiong/dataset/mvtec/wood/ground_truth/color/002_mask.png"
+      }
+    ],
+    "combined": [
+      {
+        "image": "/gpool/home/wangshaoxiong/dataset/mvtec/wood/test/combined/002.png",
+        "mask": "/gpool/home/wangshaoxiong/dataset/mvtec/wood/ground_truth/combined/002_mask.png"
+      }
+    ],
+    "hole": [
+      {
+        "image": "/gpool/home/wangshaoxiong/dataset/mvtec/wood/test/hole/008.png",
+        "mask": "/gpool/home/wangshaoxiong/dataset/mvtec/wood/ground_truth/hole/008_mask.png"
+      }
+    ],
+    "liquid": [
+      {
+        "image": "/gpool/home/wangshaoxiong/dataset/mvtec/wood/test/liquid/002.png",
+        "mask": "/gpool/home/wangshaoxiong/dataset/mvtec/wood/ground_truth/liquid/002_mask.png"
+      }
+    ],
+    "scratch": [
+      {
+        "image": "/gpool/home/wangshaoxiong/dataset/mvtec/wood/test/scratch/003.png",
+        "mask": "/gpool/home/wangshaoxiong/dataset/mvtec/wood/ground_truth/scratch/003_mask.png"
+      }
+    ]
+  },
+  "zipper": {
+    "broken_teeth": [
+      {
+        "image": "/gpool/home/wangshaoxiong/dataset/mvtec/zipper/test/broken_teeth/005.png",
+        "mask": "/gpool/home/wangshaoxiong/dataset/mvtec/zipper/ground_truth/broken_teeth/005_mask.png"
+      }
+    ],
+    "combined": [
+      {
+        "image": "/gpool/home/wangshaoxiong/dataset/mvtec/zipper/test/combined/006.png",
+        "mask": "/gpool/home/wangshaoxiong/dataset/mvtec/zipper/ground_truth/combined/006_mask.png"
+      }
+    ],
+    "fabric_border": [
+      {
+        "image": "/gpool/home/wangshaoxiong/dataset/mvtec/zipper/test/fabric_border/005.png",
+        "mask": "/gpool/home/wangshaoxiong/dataset/mvtec/zipper/ground_truth/fabric_border/005_mask.png"
+      }
+    ],
+    "fabric_interior": [
+      {
+        "image": "/gpool/home/wangshaoxiong/dataset/mvtec/zipper/test/fabric_interior/005.png",
+        "mask": "/gpool/home/wangshaoxiong/dataset/mvtec/zipper/ground_truth/fabric_interior/005_mask.png"
+      }
+    ],
+    "rough": [
+      {
+        "image": "/gpool/home/wangshaoxiong/dataset/mvtec/zipper/test/rough/006.png",
+        "mask": "/gpool/home/wangshaoxiong/dataset/mvtec/zipper/ground_truth/rough/006_mask.png"
+      }
+    ],
+    "split_teeth": [
+      {
+        "image": "/gpool/home/wangshaoxiong/dataset/mvtec/zipper/test/split_teeth/008.png",
+        "mask": "/gpool/home/wangshaoxiong/dataset/mvtec/zipper/ground_truth/split_teeth/008_mask.png"
+      }
+    ],
+    "squeezed_teeth": [
+      {
+        "image": "/gpool/home/wangshaoxiong/dataset/mvtec/zipper/test/squeezed_teeth/008.png",
+        "mask": "/gpool/home/wangshaoxiong/dataset/mvtec/zipper/ground_truth/squeezed_teeth/008_mask.png"
+      }
+    ]
+  }
+}

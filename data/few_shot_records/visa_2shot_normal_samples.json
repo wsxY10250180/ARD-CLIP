@@ -1,0 +1,50 @@
+{
+    "candle": [
+        "/gpool/home/wangshaoxiong/dataset/visa/candle/Data/Images/Normal/0281.JPG",
+        "/gpool/home/wangshaoxiong/dataset/Convert_VisA/candle/train/good/0123.JPG"
+    ],
+    "capsules": [
+        "/gpool/home/wangshaoxiong/dataset/visa/capsules/Data/Images/Normal/470.JPG",
+        "/gpool/home/wangshaoxiong/dataset/Convert_VisA/capsules/train/good/313.JPG"
+    ],
+    "cashew": [
+        "/gpool/home/wangshaoxiong/dataset/visa/cashew/Data/Images/Normal/222.JPG",
+        "/gpool/home/wangshaoxiong/dataset/Convert_VisA/cashew/train/good/125.JPG"
+    ],
+    "chewinggum": [
+        "/gpool/home/wangshaoxiong/dataset/visa/chewinggum/Data/Images/Normal/454.JPG",
+        "/gpool/home/wangshaoxiong/dataset/Convert_VisA/chewinggum/train/good/418.JPG"
+    ],
+    "fryum": [
+        "/gpool/home/wangshaoxiong/dataset/visa/fryum/Data/Images/Normal/381.JPG",
+        "/gpool/home/wangshaoxiong/dataset/Convert_VisA/fryum/train/good/361.JPG"
+    ],
+    "macaroni1": [
+        "/gpool/home/wangshaoxiong/dataset/visa/macaroni1/Data/Images/Normal/0670.JPG",
+        "/gpool/home/wangshaoxiong/dataset/Convert_VisA/macaroni1/train/good/0609.JPG"
+    ],
+    "macaroni2": [
+        "/gpool/home/wangshaoxiong/dataset/visa/macaroni2/Data/Images/Normal/0712.JPG",
+        "/gpool/home/wangshaoxiong/dataset/Convert_VisA/macaroni2/train/good/0665.JPG"
+    ],
+    "pcb1": [
+        "/gpool/home/wangshaoxiong/dataset/visa/pcb1/Data/Images/Normal/0243.JPG",
+        "/gpool/home/wangshaoxiong/dataset/Convert_VisA/pcb1/train/good/0038.JPG"
+    ],
+    "pcb2": [
+        "/gpool/home/wangshaoxiong/dataset/visa/pcb2/Data/Images/Normal/0061.JPG",
+        "/gpool/home/wangshaoxiong/dataset/Convert_VisA/pcb2/train/good/0103.JPG"
+    ],
+    "pcb3": [
+        "/gpool/home/wangshaoxiong/dataset/visa/pcb3/Data/Images/Normal/0850.JPG",
+        "/gpool/home/wangshaoxiong/dataset/Convert_VisA/pcb3/train/good/0259.JPG"
+    ],
+    "pcb4": [
+        "/gpool/home/wangshaoxiong/dataset/visa/pcb4/Data/Images/Normal/0704.JPG",
+        "/gpool/home/wangshaoxiong/dataset/Convert_VisA/pcb4/train/good/0678.JPG"
+    ],
+    "pipe_fryum": [
+        "/gpool/home/wangshaoxiong/dataset/visa/pipe_fryum/Data/Images/Normal/066.JPG",
+        "/gpool/home/wangshaoxiong/dataset/Convert_VisA/pipe_fryum/train/good/314.JPG"
+    ]
+}

@@ -1,0 +1,20 @@
+{
+    "01": [
+        "/gpool/home/wangshaoxiong/dataset/btad/01/train/ok/0341.bmp",
+        "/gpool/home/wangshaoxiong/dataset/btad/01/train/ok/0057.bmp",
+        "/gpool/home/wangshaoxiong/dataset/btad/01/train/ok/0012.bmp",
+        "/gpool/home/wangshaoxiong/dataset/btad/01/train/ok/0379.bmp"
+    ],
+    "02": [
+        "/gpool/home/wangshaoxiong/dataset/btad/02/train/ok/0154.png",
+        "/gpool/home/wangshaoxiong/dataset/btad/02/train/ok/0380.png",
+        "/gpool/home/wangshaoxiong/dataset/btad/02/train/ok/0115.png",
+        "/gpool/home/wangshaoxiong/dataset/btad/02/train/ok/0071.png"
+    ],
+    "03": [
+        "/gpool/home/wangshaoxiong/dataset/btad/03/train/ok/0708.bmp",
+        "/gpool/home/wangshaoxiong/dataset/btad/03/train/ok/0250.bmp",
+        "/gpool/home/wangshaoxiong/dataset/btad/03/train/ok/0692.bmp",
+        "/gpool/home/wangshaoxiong/dataset/btad/03/train/ok/0758.bmp"
+    ]
+}

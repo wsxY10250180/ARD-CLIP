@@ -1,0 +1,1 @@
+CUDA_VISIBLE_DEVICES=1 python test.py > ./results/text_vis.log 2>&1 &

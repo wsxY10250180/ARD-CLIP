@@ -1,0 +1,26 @@
+{
+  "01": {
+    "ko": [
+      {
+        "image": "/gpool/home/wangshaoxiong/dataset/btad/01/test/ko/0004.bmp",
+        "mask": "/gpool/home/wangshaoxiong/dataset/btad/01/ground_truth/ko/0004.png"
+      }
+    ]
+  },
+  "02": {
+    "ko": [
+      {
+        "image": "/gpool/home/wangshaoxiong/dataset/btad/02/test/ko/0128.png",
+        "mask": "/gpool/home/wangshaoxiong/dataset/btad/02/ground_truth/ko/0128.png"
+      }
+    ]
+  },
+  "03": {
+    "ko": [
+      {
+        "image": "/gpool/home/wangshaoxiong/dataset/btad/03/test/ko/0010.bmp",
+        "mask": "/gpool/home/wangshaoxiong/dataset/btad/03/ground_truth/ko/0010.bmp"
+      }
+    ]
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "candle": {
+    "bad": [
+      {
+        "image": "/gpool/home/wangshaoxiong/dataset/Convert_VisA/candle/test/bad/090.JPG",
+        "mask": "/gpool/home/wangshaoxiong/dataset/Convert_VisA/candle/ground_truth/bad/090.png"
+      }
+    ]
+  },
+  "capsules": {
+    "bad": [
+      {
+        "image": "/gpool/home/wangshaoxiong/dataset/Convert_VisA/capsules/test/bad/065.JPG",
+        "mask": "/gpool/home/wangshaoxiong/dataset/Convert_VisA/capsules/ground_truth/bad/065.png"
+      }
+    ]
+  },
+  "cashew": {
+    "bad": [
+      {
+        "image": "/gpool/home/wangshaoxiong/dataset/Convert_VisA/cashew/test/bad/045.JPG",
+        "mask": "/gpool/home/wangshaoxiong/dataset/Convert_VisA/cashew/ground_truth/bad/045.png"
+      }
+    ]
+  },
+  "chewinggum": {
+    "bad": [
+      {
+        "image": "/gpool/home/wangshaoxiong/dataset/Convert_VisA/chewinggum/test/bad/071.JPG",
+        "mask": "/gpool/home/wangshaoxiong/dataset/Convert_VisA/chewinggum/ground_truth/bad/071.png"
+      }
+    ]
+  },
+  "fryum": {
+    "bad": [
+      {
+        "image": "/gpool/home/wangshaoxiong/dataset/Convert_VisA/fryum/test/bad/054.JPG",
+        "mask": "/gpool/home/wangshaoxiong/dataset/Convert_VisA/fryum/ground_truth/bad/054.png"
+      }
+    ]
+  },
+  "macaroni1": {
+    "bad": [
+      {
+        "image": "/gpool/home/wangshaoxiong/dataset/Convert_VisA/macaroni1/test/bad/051.JPG",
+        "mask": "/gpool/home/wangshaoxiong/dataset/Convert_VisA/macaroni1/ground_truth/bad/051.png"
+      }
+    ]
+  },
+  "macaroni2": {
+    "bad": [
+      {
+        "image": "/gpool/home/wangshaoxiong/dataset/Convert_VisA/macaroni2/test/bad/061.JPG",
+        "mask": "/gpool/home/wangshaoxiong/dataset/Convert_VisA/macaroni2/ground_truth/bad/061.png"
+      }
+    ]
+  },
+  "pcb1": {
+    "bad": [
+      {
+        "image": "/gpool/home/wangshaoxiong/dataset/Convert_VisA/pcb1/test/bad/016.JPG",
+        "mask": "/gpool/home/wangshaoxiong/dataset/Convert_VisA/pcb1/ground_truth/bad/016.png"
+      }
+    ]
+  },
+  "pcb2": {
+    "bad": [
+      {
+        "image": "/gpool/home/wangshaoxiong/dataset/Convert_VisA/pcb2/test/bad/034.JPG",
+        "mask": "/gpool/home/wangshaoxiong/dataset/Convert_VisA/pcb2/ground_truth/bad/034.png"
+      }
+    ]
+  },
+  "pcb3": {
+    "bad": [
+      {
+        "image": "/gpool/home/wangshaoxiong/dataset/Convert_VisA/pcb3/test/bad/083.JPG",
+        "mask": "/gpool/home/wangshaoxiong/dataset/Convert_VisA/pcb3/ground_truth/bad/083.png"
+      }
+    ]
+  },
+  "pcb4": {
+    "bad": [
+      {
+        "image": "/gpool/home/wangshaoxiong/dataset/Convert_VisA/pcb4/test/bad/062.JPG",
+        "mask": "/gpool/home/wangshaoxiong/dataset/Convert_VisA/pcb4/ground_truth/bad/062.png"
+      }
+    ]
+  },
+  "pipe_fryum": {
+    "bad": [
+      {
+        "image": "/gpool/home/wangshaoxiong/dataset/Convert_VisA/pipe_fryum/test/bad/057.JPG",
+        "mask": "/gpool/home/wangshaoxiong/dataset/Convert_VisA/pipe_fryum/ground_truth/bad/057.png"
+      }
+    ]
+  }
+}
