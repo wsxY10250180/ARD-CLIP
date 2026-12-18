@@ -2,24 +2,19 @@
 <project version="4">
   <component name="ChangeListManager">
     <list default="true" id="93bd3da4-abb4-465e-bb8f-54e442f59f85" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/ARD-CLIP.iml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/dataset.py" beforeDir="false" afterPath="$PROJECT_DIR$/data/dataset.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/few_shot_records/btad_1shot_normal_samples.json" beforeDir="false" afterPath="$PROJECT_DIR$/data/few_shot_records/btad_1shot_normal_samples.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/few_shot_records/mvtec_1shot_normal_samples.json" beforeDir="false" afterPath="$PROJECT_DIR$/data/few_shot_records/mvtec_1shot_normal_samples.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/few_shot_records/visa_1shot_normal_samples.json" beforeDir="false" afterPath="$PROJECT_DIR$/data/few_shot_records/visa_1shot_normal_samples.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/generate_dataset_json/btad.py" beforeDir="false" afterPath="$PROJECT_DIR$/data/generate_dataset_json/btad.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/generate_dataset_json/mvtec.py" beforeDir="false" afterPath="$PROJECT_DIR$/data/generate_dataset_json/mvtec.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/generate_dataset_json/visa.py" beforeDir="false" afterPath="$PROJECT_DIR$/data/generate_dataset_json/visa.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/models/adapter.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/requirements.txt" beforeDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/command.sh" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/utils/convert_dataset_structure.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/utils/draw.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/utils/mine_qualitative_cases.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/deployment.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/deployment.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/e_free.sh" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/e_free2.sh" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/test.py" beforeDir="false" afterPath="$PROJECT_DIR$/test.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/test_finetune.sh" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/test_trainingfree.sh" beforeDir="false" afterPath="$PROJECT_DIR$/test_trainingfree.sh" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/train.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/train.sh" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/utils/logger.py" beforeDir="false" afterPath="$PROJECT_DIR$/utils/logger.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/utils/loss.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/utils/func.py" beforeDir="false" afterPath="$PROJECT_DIR$/utils/func.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -48,32 +43,34 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "Python.brats.executor": "Run",
-    "Python.convert_visa_to_mvtec.executor": "Run",
-    "Python.test.executor": "Debug",
-    "Python.visa2.executor": "Run",
-    "Python.visualizer.executor": "Run",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "codeWithMe.voiceChat.enabledByDefault": "false",
-    "git-widget-placeholder": "main",
-    "last_opened_file_path": "D:/files/PhD/论文/wsx_paper(ARDCLIP)/ARD-CLIP/data/generate_dataset_json",
-    "nodejs_package_manager_path": "npm",
-    "settings.editor.selected.configurable": "com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Python.brats.executor&quot;: &quot;Run&quot;,
+    &quot;Python.convert_visa_to_mvtec.executor&quot;: &quot;Run&quot;,
+    &quot;Python.draw.executor&quot;: &quot;Run&quot;,
+    &quot;Python.test.executor&quot;: &quot;Debug&quot;,
+    &quot;Python.visa2.executor&quot;: &quot;Run&quot;,
+    &quot;Python.visualizer.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;last_opened_file_path&quot;: &quot;D:/develop/repr/ARD-CLIP&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="D:\develop\repr\ARD-CLIP\utils" />
       <recent name="D:\files\PhD\论文\wsx_paper(ARDCLIP)\ARD-CLIP\data\generate_dataset_json" />
     </key>
   </component>
-  <component name="RunManager" selected="Python.brats">
+  <component name="RunManager" selected="Python.draw">
     <configuration name="brats" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="ARD-CLIP" />
       <option name="ENV_FILES" value="" />
@@ -116,6 +113,31 @@
       <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
       <option name="RUN_TOOL" value="" />
       <option name="SCRIPT_NAME" value="$PROJECT_DIR$/data/generate_dataset_json/convert_visa_to_mvtec.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="draw" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="ARD-CLIP" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/utils" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/utils/draw.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
@@ -181,45 +203,20 @@
       <option name="INPUT_FILE" value="" />
       <method v="2" />
     </configuration>
-    <configuration name="visualizer" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
-      <module name="ARD-CLIP" />
-      <option name="ENV_FILES" value="" />
-      <option name="INTERPRETER_OPTIONS" value="" />
-      <option name="PARENT_ENVS" value="true" />
-      <envs>
-        <env name="PYTHONUNBUFFERED" value="1" />
-      </envs>
-      <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/utils" />
-      <option name="IS_MODULE_SDK" value="true" />
-      <option name="ADD_CONTENT_ROOTS" value="true" />
-      <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="DEBUG_JUST_MY_CODE" value="false" />
-      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
-      <option name="RUN_TOOL" value="" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/utils/visualizer.py" />
-      <option name="PARAMETERS" value="" />
-      <option name="SHOW_COMMAND_LINE" value="false" />
-      <option name="EMULATE_TERMINAL" value="false" />
-      <option name="MODULE_MODE" value="false" />
-      <option name="REDIRECT_INPUT" value="false" />
-      <option name="INPUT_FILE" value="" />
-      <method v="2" />
-    </configuration>
     <list>
       <item itemvalue="Python.brats" />
       <item itemvalue="Python.convert_visa_to_mvtec" />
+      <item itemvalue="Python.draw" />
       <item itemvalue="Python.test" />
       <item itemvalue="Python.visa2" />
-      <item itemvalue="Python.visualizer" />
     </list>
     <recent_temporary>
       <list>
-        <item itemvalue="Python.brats" />
+        <item itemvalue="Python.draw" />
         <item itemvalue="Python.test" />
+        <item itemvalue="Python.brats" />
         <item itemvalue="Python.convert_visa_to_mvtec" />
         <item itemvalue="Python.visa2" />
-        <item itemvalue="Python.visualizer" />
       </list>
     </recent_temporary>
   </component>
@@ -241,7 +238,17 @@
       <workItem from="1786437592302" duration="15095000" />
       <workItem from="1786526658403" duration="13172000" />
       <workItem from="1786550076590" duration="2416000" />
-      <workItem from="1786786151076" duration="18538000" />
+      <workItem from="1786786151076" duration="19651000" />
+      <workItem from="1787107972149" duration="87000" />
+      <workItem from="1787473982727" duration="8984000" />
+      <workItem from="1787544020740" duration="5338000" />
+      <workItem from="1788084403212" duration="56107000" />
+      <workItem from="1789202464054" duration="267000" />
+      <workItem from="1790153266542" duration="1678000" />
+      <workItem from="1790157348274" duration="327000" />
+      <workItem from="1793867649818" duration="121000" />
+      <workItem from="1793867794812" duration="385000" />
+      <workItem from="1797583154337" duration="447000" />
     </task>
     <servers />
   </component>
@@ -249,7 +256,8 @@
     <option name="version" value="3" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
-    <SUITE FILE_PATH="coverage/ARD_CLIP$test.coverage" NAME="test Coverage Results" MODIFIED="1786534266659" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/ARD_CLIP$draw.coverage" NAME="draw Coverage Results" MODIFIED="1788864494272" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/utils" />
+    <SUITE FILE_PATH="coverage/ARD_CLIP$test.coverage" NAME="test Coverage Results" MODIFIED="1788851557540" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/ARD_CLIP$convert_visa_to_mvtec.coverage" NAME="convert_visa_to_mvtec Coverage Results" MODIFIED="1786416738026" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/data/generate_dataset_json" />
     <SUITE FILE_PATH="coverage/ARD_CLIP$visa2.coverage" NAME="visa2 Coverage Results" MODIFIED="1786377270743" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/data/generate_dataset_json" />
     <SUITE FILE_PATH="coverage/ARD_CLIP$brats.coverage" NAME="brats Coverage Results" MODIFIED="1786867146262" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/data/generate_dataset_json" />

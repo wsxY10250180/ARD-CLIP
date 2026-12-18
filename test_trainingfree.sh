@@ -1,12 +1,12 @@
 #!/bin/bash
 #SBATCH --job-name=wsx
 #SBATCH --partition=mixed
-#SBATCH --exclude=R750XA-3
+#SBATCH --exclude=R760XA-3,R4900-5
 #SBATCH --output=./log.txt
 
 K_SHOT=1
 SAVE_PATH="./results/"
-DATASET='brats'
+DATASET='mvtec'
 
 python test.py \
     --dataset   ${DATASET} \
@@ -15,5 +15,5 @@ python test.py \
     --k_shot    ${K_SHOT} \
     --ref_json  ./data/few_shot_records/${DATASET}_${K_SHOT}shot_normal_samples.json \
     --anomaly_ref_json ./data/few_shot_records/${DATASET}_anormal_samples.json \
-    --log_name ${DATASET}_shot${K_SHOT}_baseline_map
-#    --disable_anomaly_map_save \
+    --log_name ${DATASET}_lam0.25 \
+    --disable_anomaly_map_save

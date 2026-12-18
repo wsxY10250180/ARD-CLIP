@@ -188,14 +188,14 @@ def test(args):
                 if layer_num in TEXT_LAYERS:
                     score_text = (feat @ R_t.unsqueeze(-1)).squeeze(-1)
                     score_text = torch.clamp(score_text, min=0)
-                    # score_text_gate = compute_text_score_with_visual_repulsion(feat.squeeze(0), a_patches, matched_ref.squeeze(0), alpha=0.5)
-                    # score_text = score_text * score_text_gate
+                    score_text_gate = compute_text_score_with_visual_repulsion(feat.squeeze(0), a_patches, matched_ref.squeeze(0), alpha=0.5)
+                    score_text = score_text * score_text_gate
                     maps_text.append(score_text.view(B, 1, H_feat, H_feat))
 
                 if layer_num in VIS_LAYERS:
                     score_vis = torch.norm(feat - matched_ref, p=2, dim=-1)
-                    # score_vis_gate = compute_visual_score_with_abnormal_repulsion(score_vis, feat.squeeze(0), a_patches)
-                    # score_vis = score_vis * score_vis_gate
+                    score_vis_gate = compute_visual_score_with_abnormal_repulsion(score_vis, feat.squeeze(0), a_patches, beta=0.5)
+                    score_vis = score_vis * score_vis_gate
                     maps_vis.append(score_vis.view(B, 1, H_feat, H_feat))
 
             M_text = avg_upsample(maps_text)
@@ -219,9 +219,11 @@ def test(args):
             a_ref_cls_features = F.normalize(anomaly_visual_memory[cls_name[0]][a_type]['global'], dim=-1)
             feat_global = image_features / image_features.norm(dim=-1, keepdim=True)
 
-            R_t_enh = R_t
-            # R_t_enh = R_t * 0.5 + a_ref_cls_features * 0.5
-            # R_t_enh = F.normalize(R_t_enh, dim=-1)
+            lam = 0.5
+
+            # R_t_enh = R_t
+            R_t_enh = R_t * lam + a_ref_cls_features * (1 - lam)
+            R_t_enh = F.normalize(R_t_enh, dim=-1)
             s_text_cls = (feat_global.unsqueeze(1) @ R_t_enh.unsqueeze(-1)).squeeze(-1).squeeze(-1).unsqueeze(1)
             s_text_cls = torch.clamp(s_text_cls, min=0)
 

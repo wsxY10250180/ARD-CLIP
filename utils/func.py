@@ -6,22 +6,20 @@ def compute_visual_score_with_abnormal_repulsion(
         scores_vis,
         query_patch_feats,  # [N, D]  当前查询图像的patch特征（L2归一化）
         anomaly_bank,  # [M, D]  异常记忆库所有特征（L2归一化）
-        eps=1e-8,
-        temperature=0.1,
-        norm_pow=2
+        beta=0.5
 ):
-    dist_normal = scores_vis ** norm_pow
+    dist_normal = scores_vis ** 2
 
     dist_to_abn = torch.cdist(query_patch_feats, anomaly_bank)
     top_sims, top_indices = torch.topk(dist_to_abn, k=dist_to_abn.shape[-1], dim=-1, largest=False)
-    logits = -top_sims / temperature
+    logits = -top_sims / 0.1
     weights = torch.softmax(logits, dim=-1)
     selected = anomaly_bank[top_indices]  # [N, K, D]
     agg_abn = torch.sum(weights.unsqueeze(-1) * selected, dim=1)  # [N, D]
     agg_abn = F.normalize(agg_abn, dim=-1)
-    min_dist_abnormal = torch.norm(query_patch_feats - agg_abn, dim=-1) ** norm_pow
+    min_dist_abnormal = torch.norm(query_patch_feats - agg_abn, dim=-1) ** 2
 
-    scores_gate = dist_normal / (dist_normal + 0.5 * min_dist_abnormal + eps)
+    scores_gate = dist_normal / (dist_normal + beta * min_dist_abnormal + 1e-8)
     return scores_gate  # [N]
 
 
